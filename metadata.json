@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Island",
+  "description": "Front-camera Dynamic Island hub for live music playback, clock, timer, stopwatch, and call alerts without drawing over other apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

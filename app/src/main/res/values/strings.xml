@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Orbit Island</string>
+    <string name="tagline">Front-camera live capsule</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Island</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_clock">Clock</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_settings">Tune</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_island_pill">Orbit Island live capsule, tap to expand or collapse</string>
+    <string name="cd_album_art">Track album artwork</string>
+    <string name="cd_play_pause">Play or pause audio</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_prev_track">Previous track</string>
+    <string name="cd_answer_call">Answer call</string>
+    <string name="cd_decline_call">Decline call</string>
+    <string name="cd_end_call">End call</string>
+    <string name="cd_dial_contact">Open system dialer for contact</string>
+    <string name="cd_contact_avatar">Contact portrait</string>
+    <string name="cd_add_contact">Add quick-dial contact</string>
+    <string name="cd_remove_contact">Remove contact</string>
+    <string name="cd_standby_mode">Enter full-screen desk clock mode</string>
+    <string name="cd_exit_standby">Exit desk clock mode</string>
+    <string name="cd_import_audio">Import local audio file</string>
+    <string name="cd_camera_cutout">Front camera cutout anchor</string>
+    <string name="cd_notifications">Send live status bar alert</string>
+
+    <!-- Notification Channels -->
+    <string name="notif_channel_live_name">Live Island Updates</string>
+    <string name="notif_channel_live_desc">Shows active music, timers, and stopwatch in the status bar without drawing over other apps.</string>
+    <string name="notif_channel_call_name">Call Preview Alerts</string>
+    <string name="notif_channel_call_desc">Displays high-priority heads-up call previews near the front camera area.</string>
+
+    <!-- Labels & Status -->
+    <string name="zero_overlay_badge">No Overlay</string>
+    <string name="listener_connected">Listener Active</string>
+    <string name="listener_needed">Enable Access</string>
+    <string name="listener_explanation">Reads active music playback and incoming call notifications from other apps (Spotify, YouTube Music, Phone, WhatsApp) directly into the camera capsule without Draw Over Other Apps.</string>
+    <string name="cutout_detected">Camera cutout detected</string>
+    <string name="cutout_simulated">Adaptive camera anchor</string>
+    <string name="action_expand">Expand</string>
+    <string name="action_collapse">Collapse</string>
+    <string name="action_desk_clock">Desk Clock</string>
+    <string name="action_enable_alerts">Enable Alerts</string>
+    <string name="action_enable_listener">Open Listener Settings</string>
+    <string name="action_alerts_active">Alerts Active</string>
+    <string name="action_import_audio">Import Audio</string>
+    <string name="action_preview_call">Test Incoming Call</string>
+    <string name="action_post_notification">Status Bar Ping</string>
+    <string name="action_add_favorite">Add Favorite</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_lap">Lap</string>
+    <string name="action_dial">Dial</string>
+    <string name="action_reset_tuning">Reset Defaults</string>
+    <string name="empty_laps">Tap Lap while running to record split times.</string>
+    <string name="empty_favorites">Add your frequent contacts for one-tap system dialing.</string>
+    <string name="empty_external_events">Play music or receive a call after granting Notification Access to see live events here.</string>
+</resources>
